@@ -30,7 +30,7 @@ dependencies = [
 dynamic = ["version"]
 
 [project.urls]
-Homepage = "https://m-i-n-d.ai/developer"
+Homepage = "https://docs.m-i-n-d.ai"
 Source = "https://github.com/theastraway/crewai-mind"
 Issues = "https://github.com/theastraway/crewai-mind/issues"
 

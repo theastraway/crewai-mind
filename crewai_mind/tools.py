@@ -16,7 +16,7 @@ Mode = Literal["mix", "hybrid", "global", "local", "naive"]
 _ENV_VARS = [
     EnvVar(
         name="MIND_API_KEY",
-        description="MIND API key (starts with mind_). Create one at https://m-i-n-d.ai/developer",
+        description="MIND API key (starts with mind_). Create one at https://docs.m-i-n-d.ai",
         required=True,
     ),
     EnvVar(
