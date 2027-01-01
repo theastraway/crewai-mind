@@ -23,7 +23,7 @@ pip install crewai-mind
 ```
 
 It needs `crewai>=1.15` and Python 3.10 to 3.13. You also need a MIND API key, which starts with
-`mind_`. Create one at [m-i-n-d.ai/developer](https://m-i-n-d.ai/developer)
+`mind_`. Create one at [docs.m-i-n-d.ai](https://docs.m-i-n-d.ai)
 (Settings → Developer → API Keys).
 
 ```bash

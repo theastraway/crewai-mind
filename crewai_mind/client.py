@@ -1,4 +1,4 @@
-"""Minimal client for the MIND Developer REST API (https://m-i-n-d.ai/developer).
+"""Minimal client for the MIND Developer REST API (https://docs.m-i-n-d.ai).
 
 Endpoint shapes follow the official MIND MCP server (github.com/theastraway/MIND_mcp)
 and the MIND LangChain package (github.com/theastraway/langchain-mind).
@@ -74,7 +74,7 @@ class MindClient:
         if not key:
             raise ValueError(
                 "A MIND API key is required. Pass api_key or set MIND_API_KEY. "
-                "Create one at https://m-i-n-d.ai/developer"
+                "Create one at https://docs.m-i-n-d.ai"
             )
         self.base_url = (base_url or os.environ.get("MIND_BASE_URL") or DEFAULT_BASE_URL).rstrip(
             "/"
